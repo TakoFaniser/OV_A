@@ -1,0 +1,24 @@
+# Environments
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Data & Config
+viking_data/
+ov.conf
+*.pdf
+pdf_toc.txt
+extract_pdf.py
+
+# System
+.DS_Store
+Thumbs.db
